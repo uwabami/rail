@@ -1,4 +1,4 @@
-;;; test/test-helper.el --- Helper script for batch testing
+;;; test/test-helper.el --- Helper script for batch testing -*- lexical-binding: t; -*-
 
 (require 'package)
 (setq package-user-dir (expand-file-name ".test-elpa" (locate-dominating-file default-directory "Makefile")))

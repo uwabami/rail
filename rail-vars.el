@@ -1,4 +1,4 @@
-;;; rail-vars.el --- Replace Agent-string Internal Library
+;;; rail-vars.el --- Replace Agent-string Internal Library -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 1999 by Free Software Foundation, Inc.
 
@@ -53,7 +53,7 @@
     ("MULE"          . mule)
     )
   "Association-list of product name.
-Each pair is '(\"Name\" . kind)")
+Each pair is (\"Name\" . kind).")
 
 ;; Mule UTF-2000-MULE version format
 (defvar rail-mule-version-header-format
@@ -123,7 +123,8 @@ Each codename should be aligned like `rail-user-agent-header-format'.")
 ;; for rail-user-agent
 (defvar rail-user-agent-convert-statically t
   "Convert codename statically.
-If non-nil, rail replaces `mime-edit-user-agent-value' and `mime-edit-mime-version-value'.")
+If non-nil, rail replaces `mime-edit-user-agent-value' and
+`mime-edit-mime-version-value'.")
 (defvar rail-user-agent-convert-dynamically t
   "Convert codename dynamically.
 If non-nli, rail replaces User-Agent: and MIME-Version: header

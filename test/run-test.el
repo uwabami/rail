@@ -1,4 +1,4 @@
-;;; ;; test/run-test.el ---
+;;; ;; test/run-test.el --- -*- lexical-binding: t; -*-
 ;; Copyright (C) 2018 by Free Software Foundation, Inc.
 
 ;; Author: Youhei SASAKI <uwabami@gfd-dennou.org>

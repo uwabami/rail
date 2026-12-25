@@ -1,4 +1,4 @@
-;;; rail-common.el --- Replace Agent-string Internal Library -*- coding: iso-2022-7bit-ss2; -*-
+;;; rail-common.el --- Replace Agent-string Internal Library -*- coding: iso-2022-7bit-ss2; lexical-binding: t; -*-
 
 ;; Copyright (C) 1999 by Free Software Foundation, Inc.
 

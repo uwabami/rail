@@ -8,8 +8,6 @@
 |           | 2010-2018 Youhei SASAKI                |
 | License   | [[https://raw.github.com/uwabami/rail/master/GPL-2][GPL-2+]]                                 |
 
-*本バージョンより, Meadow と irchat-pj の support を廃止しました*
-
 * RAIL とは?
 
 RAIL -- Replace Agent-string Internal Library レイルは, 以下の機能を提供しています:

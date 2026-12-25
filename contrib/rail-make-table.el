@@ -1,4 +1,4 @@
-;; rail-make-table.el -- rail-table-*.el generater
+;; rail-make-table.el -- rail-table-*.el generater -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 1999 by Free Software Foundation, Inc.
 
@@ -108,7 +108,7 @@ If non-nil ADD-FLAG, read ADD_IDENTIFIER_VERSION."
           ;; insert
           ;(unless (string= "" coding)
 	  ; (insert (format ";; -*- coding: %s; -*-\n\n" coding)))
-	  (insert (format ";; -*- coding: ctext; -*-\n\n"))
+	  (insert (format ";; -*- coding: ctext; lexical-binding: t; -*-\n\n"))
           (rail-make-table-insert-defvar
            (concat "rail-" identifier "-codename-alist")
            value docstring)

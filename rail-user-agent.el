@@ -1,4 +1,4 @@
-;;; rail-user-agent.el --- Replace Agent-string Internal Library
+;;; rail-user-agent.el --- Replace Agent-string Internal Library -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 1999 by Free Software Foundation, Inc.
 
@@ -118,7 +118,7 @@
 (defun rail-user-agent-replace-string ()
   "Replace mime-edit-user-agent-value and mime-edit-mime-version-value."
   (and rail-user-agent-convert-statically
-       (let (buf codename)
+       (let (buf)
          (save-excursion
            (setq buf (get-buffer-create rail-temporary-buffer-name))
            (if (set-buffer buf)
