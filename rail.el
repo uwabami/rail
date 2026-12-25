@@ -4,7 +4,7 @@
 
 ;; Author: SHIMADA Mitsunobu <simm-emacs@fan.gr.jp>
 ;;         Youhei SASAKI <uwabami@gfd-dennou.org>
-;; Version: 1.2.14
+;; Version: 1.2.15
 ;; Package-Requires: ((emacs "27.1")(semi "14"))
 ;; Keywords: MULE, Genji, FLIM, SEMI, Rail
 ;; URL: https://github.com/uwabami/rail
