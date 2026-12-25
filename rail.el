@@ -37,12 +37,12 @@
 ;; Replace ISO-8859-1 character into ISO-8859-4
 (when rail-user-agent-replace-into-iso8859-4
   (with-eval-after-load "mime-def"
-    '(aset mime-library-product 2
-           (rail-replace-into-iso8859-4 (aref mime-library-product 2)))))
+    (aset mime-library-product 2
+          (rail-replace-into-iso8859-4 (aref mime-library-product 2)))))
 (when rail-user-agent-replace-into-iso8859-4
   (with-eval-after-load "semi-def"
-    '(aset mime-user-interface-product 2
-           (rail-replace-into-iso8859-4 (aref mime-user-interface-product 2)))))
+    (aset mime-user-interface-product 2
+          (rail-replace-into-iso8859-4 (aref mime-user-interface-product 2)))))
 ;; Update mule version
 (when rail-emulate-genjis
   (setq mule-version (rail-replace-codename mule-version nil
